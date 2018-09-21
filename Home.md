@@ -4,8 +4,10 @@
 
 3. Start exist-db Dashboard (for help: http://exist-db.org/exist/apps/doc/dashboard.xml)
 
-4. In apps-directory create "xml-data/persons" folders. In "persons" folder will be saved TEI files
+4. From dashboard open Collection Browser (for help: http://exist-db.org/exist/apps/doc/uploading-files.xml) or open from dashboard Java Admin Client
 
-5. Start Package Manager from Dashboard and add .XAR to applications
+5. In apps-directory create "xml-data/persons" folders. In "persons" folder will be saved TEI files
 
-6. Start Metadata Editor application from Dashboard 
+6. Start Package Manager from Dashboard and add .XAR to applications
+
+7. Start Metadata Editor application from Dashboard 
